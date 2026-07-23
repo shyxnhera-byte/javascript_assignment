@@ -4,6 +4,7 @@ console.log(shoppingList)
 
 //TASK 1
 //Display the Shopping list
+// Use for...of loop to display items
 function displayItems(){
     for(const item of shoppingList){
         console.log(item)
@@ -12,7 +13,7 @@ function displayItems(){
 
 
 //TASK 2
-//Add a new item
+//Add a new item using push.   arrray.push()
 function addItem(item){
     shoppingList.push(item)
     displayItems()
@@ -20,7 +21,7 @@ function addItem(item){
 
 
 //TASK 3
-//Remove an item
+//Remove an item using index and splice
 function removeItem(item){
     const targetIndex = shoppingList.indexOf(item)  //capture index of item to be removed
     if(targetIndex >= 0){                      //condition
@@ -32,7 +33,7 @@ function removeItem(item){
 
 
 //TASK 4
-// Search for an item
+// Search for an item using includes.  array.includes()
 function searchItem(item){
     if (shoppingList.includes(item)){
         console.log(item + " exists")
@@ -48,7 +49,7 @@ function countItems(array){
 console.log(array.length)
 }
 //TASK 6
-//Create priority list
+//Create priority list using slice   .  array.slice(start , end)
 function priorityList(){
     const priority = shoppingList.slice(0,3)
     priority.forEach(item => { console.log(item)
